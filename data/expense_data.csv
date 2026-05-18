@@ -1,0 +1,463 @@
+Date,Category,Amount,Payment_Method,Description
+2025-01-01,Food,2951,Cash,Food expense
+2025-01-01,Shopping,979,Debit Card,Shopping expense
+2025-01-02,Food,493,UPI,Food expense
+2025-01-02,Bills,3752,Cash,Bills expense
+2025-01-03,Bills,1778,Debit Card,Bills expense
+2025-01-03,Travel,3490,Cash,Travel expense
+2025-01-03,Bills,3262,Credit Card,Bills expense
+2025-01-03,Shopping,1748,Cash,Shopping expense
+2025-01-04,Entertainment,741,UPI,Entertainment expense
+2025-01-05,Bills,1138,Credit Card,Bills expense
+2025-01-05,Travel,1721,Cash,Travel expense
+2025-01-05,Food,3810,Credit Card,Food expense
+2025-01-05,Travel,3388,Cash,Travel expense
+2025-01-06,Shopping,1790,UPI,Shopping expense
+2025-01-06,Entertainment,3973,Debit Card,Entertainment expense
+2025-01-06,Shopping,323,Credit Card,Shopping expense
+2025-01-06,Entertainment,1909,Cash,Entertainment expense
+2025-01-07,Health,4388,Debit Card,Health expense
+2025-01-07,Entertainment,3864,Debit Card,Entertainment expense
+2025-01-08,Food,1226,UPI,Food expense
+2025-01-08,Food,3610,Debit Card,Food expense
+2025-01-08,Food,1320,Cash,Food expense
+2025-01-09,Travel,3838,UPI,Travel expense
+2025-01-09,Food,1154,Cash,Food expense
+2025-01-09,Bills,579,Cash,Bills expense
+2025-01-09,Food,544,Credit Card,Food expense
+2025-01-10,Shopping,4307,Debit Card,Shopping expense
+2025-01-10,Food,558,UPI,Food expense
+2025-01-11,Entertainment,4275,Debit Card,Entertainment expense
+2025-01-11,Food,185,Cash,Food expense
+2025-01-11,Food,4604,UPI,Food expense
+2025-01-12,Health,1324,Credit Card,Health expense
+2025-01-13,Entertainment,4275,Credit Card,Entertainment expense
+2025-01-14,Food,1679,Cash,Food expense
+2025-01-14,Health,3449,UPI,Health expense
+2025-01-14,Travel,2851,Credit Card,Travel expense
+2025-01-15,Health,1974,UPI,Health expense
+2025-01-16,Travel,196,Debit Card,Travel expense
+2025-01-17,Bills,1627,Credit Card,Bills expense
+2025-01-17,Entertainment,3697,Credit Card,Entertainment expense
+2025-01-17,Bills,4064,Credit Card,Bills expense
+2025-01-18,Shopping,1224,Credit Card,Shopping expense
+2025-01-18,Health,201,UPI,Health expense
+2025-01-18,Food,2575,Credit Card,Food expense
+2025-01-19,Health,2200,Cash,Health expense
+2025-01-19,Food,2667,Cash,Food expense
+2025-01-19,Health,1781,Debit Card,Health expense
+2025-01-19,Entertainment,2500,UPI,Entertainment expense
+2025-01-20,Entertainment,2647,Cash,Entertainment expense
+2025-01-21,Food,3578,Debit Card,Food expense
+2025-01-21,Entertainment,134,UPI,Entertainment expense
+2025-01-22,Bills,4497,UPI,Bills expense
+2025-01-22,Bills,1669,Credit Card,Bills expense
+2025-01-22,Health,847,Debit Card,Health expense
+2025-01-23,Bills,188,Debit Card,Bills expense
+2025-01-23,Entertainment,304,UPI,Entertainment expense
+2025-01-24,Food,3045,Credit Card,Food expense
+2025-01-25,Travel,2387,Credit Card,Travel expense
+2025-01-26,Food,2664,Cash,Food expense
+2025-01-26,Travel,983,Credit Card,Travel expense
+2025-01-27,Food,2034,Cash,Food expense
+2025-01-28,Entertainment,3021,Credit Card,Entertainment expense
+2025-01-28,Travel,3275,Cash,Travel expense
+2025-01-29,Food,2796,Cash,Food expense
+2025-01-29,Bills,4013,Credit Card,Bills expense
+2025-01-29,Health,1950,Cash,Health expense
+2025-01-29,Shopping,2187,Credit Card,Shopping expense
+2025-01-30,Food,2760,UPI,Food expense
+2025-01-30,Health,3933,Cash,Health expense
+2025-01-31,Entertainment,645,Debit Card,Entertainment expense
+2025-02-01,Health,3291,Debit Card,Health expense
+2025-02-01,Bills,1682,Credit Card,Bills expense
+2025-02-02,Health,2407,UPI,Health expense
+2025-02-02,Travel,4771,Credit Card,Travel expense
+2025-02-03,Shopping,388,UPI,Shopping expense
+2025-02-03,Entertainment,3320,Cash,Entertainment expense
+2025-02-04,Shopping,199,Credit Card,Shopping expense
+2025-02-05,Entertainment,194,Credit Card,Entertainment expense
+2025-02-05,Bills,4574,Debit Card,Bills expense
+2025-02-05,Travel,4857,Cash,Travel expense
+2025-02-05,Bills,847,Credit Card,Bills expense
+2025-02-06,Travel,4969,UPI,Travel expense
+2025-02-06,Food,3883,Credit Card,Food expense
+2025-02-06,Shopping,990,Cash,Shopping expense
+2025-02-06,Travel,3462,Debit Card,Travel expense
+2025-02-07,Travel,270,Cash,Travel expense
+2025-02-07,Health,4334,Debit Card,Health expense
+2025-02-07,Shopping,2341,Credit Card,Shopping expense
+2025-02-07,Shopping,518,Cash,Shopping expense
+2025-02-08,Food,3903,Credit Card,Food expense
+2025-02-09,Shopping,4983,UPI,Shopping expense
+2025-02-09,Shopping,539,Credit Card,Shopping expense
+2025-02-09,Entertainment,2409,Cash,Entertainment expense
+2025-02-09,Health,4626,Debit Card,Health expense
+2025-02-10,Health,3608,Credit Card,Health expense
+2025-02-10,Food,3037,UPI,Food expense
+2025-02-11,Travel,2928,UPI,Travel expense
+2025-02-11,Entertainment,1432,Debit Card,Entertainment expense
+2025-02-11,Health,2617,UPI,Health expense
+2025-02-12,Bills,217,UPI,Bills expense
+2025-02-13,Travel,4451,Debit Card,Travel expense
+2025-02-14,Travel,3891,Cash,Travel expense
+2025-02-14,Shopping,4183,Debit Card,Shopping expense
+2025-02-14,Bills,4543,UPI,Bills expense
+2025-02-15,Entertainment,3628,UPI,Entertainment expense
+2025-02-15,Food,4598,Cash,Food expense
+2025-02-15,Shopping,3580,Debit Card,Shopping expense
+2025-02-15,Shopping,1962,Cash,Shopping expense
+2025-02-16,Travel,1504,Debit Card,Travel expense
+2025-02-16,Shopping,2110,Credit Card,Shopping expense
+2025-02-17,Bills,4003,UPI,Bills expense
+2025-02-17,Entertainment,678,Credit Card,Entertainment expense
+2025-02-18,Health,1009,UPI,Health expense
+2025-02-18,Health,4732,UPI,Health expense
+2025-02-18,Health,919,UPI,Health expense
+2025-02-19,Entertainment,2460,Cash,Entertainment expense
+2025-02-19,Food,1585,UPI,Food expense
+2025-02-19,Food,3068,Cash,Food expense
+2025-02-19,Bills,282,Credit Card,Bills expense
+2025-02-20,Bills,2023,Debit Card,Bills expense
+2025-02-20,Health,4433,Debit Card,Health expense
+2025-02-20,Health,3048,Debit Card,Health expense
+2025-02-20,Travel,3359,Debit Card,Travel expense
+2025-02-21,Travel,3931,Cash,Travel expense
+2025-02-22,Shopping,179,Debit Card,Shopping expense
+2025-02-22,Travel,1367,Credit Card,Travel expense
+2025-02-22,Travel,2217,Cash,Travel expense
+2025-02-22,Travel,1555,Debit Card,Travel expense
+2025-02-23,Entertainment,1760,UPI,Entertainment expense
+2025-02-23,Bills,3252,Credit Card,Bills expense
+2025-02-23,Food,1972,UPI,Food expense
+2025-02-23,Travel,2058,Cash,Travel expense
+2025-02-24,Travel,771,Debit Card,Travel expense
+2025-02-25,Travel,4312,Debit Card,Travel expense
+2025-02-25,Entertainment,615,Cash,Entertainment expense
+2025-02-26,Entertainment,4236,UPI,Entertainment expense
+2025-02-26,Shopping,1033,Credit Card,Shopping expense
+2025-02-26,Bills,1734,UPI,Bills expense
+2025-02-27,Travel,4829,Debit Card,Travel expense
+2025-02-27,Food,1124,UPI,Food expense
+2025-02-27,Travel,4959,UPI,Travel expense
+2025-02-28,Health,2197,Debit Card,Health expense
+2025-02-28,Entertainment,826,Credit Card,Entertainment expense
+2025-03-01,Health,4630,Credit Card,Health expense
+2025-03-01,Bills,4150,Cash,Bills expense
+2025-03-01,Food,4433,UPI,Food expense
+2025-03-01,Shopping,3902,UPI,Shopping expense
+2025-03-02,Health,4051,UPI,Health expense
+2025-03-03,Entertainment,1583,UPI,Entertainment expense
+2025-03-04,Food,4027,UPI,Food expense
+2025-03-04,Shopping,3347,Cash,Shopping expense
+2025-03-04,Bills,616,Debit Card,Bills expense
+2025-03-05,Food,787,Credit Card,Food expense
+2025-03-05,Entertainment,3115,Cash,Entertainment expense
+2025-03-06,Health,932,UPI,Health expense
+2025-03-07,Travel,660,UPI,Travel expense
+2025-03-08,Entertainment,4841,Credit Card,Entertainment expense
+2025-03-08,Bills,4088,Debit Card,Bills expense
+2025-03-08,Travel,645,Cash,Travel expense
+2025-03-09,Food,2304,Debit Card,Food expense
+2025-03-09,Food,1541,Cash,Food expense
+2025-03-09,Shopping,1698,UPI,Shopping expense
+2025-03-09,Health,1320,UPI,Health expense
+2025-03-10,Travel,4765,Credit Card,Travel expense
+2025-03-10,Entertainment,4055,Credit Card,Entertainment expense
+2025-03-10,Shopping,4939,Cash,Shopping expense
+2025-03-11,Travel,4880,Debit Card,Travel expense
+2025-03-11,Bills,2036,Debit Card,Bills expense
+2025-03-11,Bills,4700,Cash,Bills expense
+2025-03-12,Food,2875,Cash,Food expense
+2025-03-13,Shopping,2786,Cash,Shopping expense
+2025-03-13,Bills,4902,Credit Card,Bills expense
+2025-03-14,Entertainment,3444,UPI,Entertainment expense
+2025-03-14,Health,2302,Debit Card,Health expense
+2025-03-14,Shopping,414,Debit Card,Shopping expense
+2025-03-14,Travel,1141,UPI,Travel expense
+2025-03-15,Health,3708,Credit Card,Health expense
+2025-03-16,Shopping,1030,Debit Card,Shopping expense
+2025-03-16,Health,805,Debit Card,Health expense
+2025-03-16,Bills,2557,Cash,Bills expense
+2025-03-16,Entertainment,4219,Cash,Entertainment expense
+2025-03-17,Travel,1529,Credit Card,Travel expense
+2025-03-17,Shopping,4567,Debit Card,Shopping expense
+2025-03-17,Food,3744,Credit Card,Food expense
+2025-03-17,Entertainment,1101,Credit Card,Entertainment expense
+2025-03-18,Food,4774,Debit Card,Food expense
+2025-03-18,Health,495,Cash,Health expense
+2025-03-18,Health,126,UPI,Health expense
+2025-03-19,Travel,1911,Debit Card,Travel expense
+2025-03-20,Health,1857,Credit Card,Health expense
+2025-03-20,Travel,230,UPI,Travel expense
+2025-03-21,Health,3350,UPI,Health expense
+2025-03-21,Shopping,1151,UPI,Shopping expense
+2025-03-22,Food,2053,Debit Card,Food expense
+2025-03-22,Food,2629,Debit Card,Food expense
+2025-03-22,Health,387,Cash,Health expense
+2025-03-23,Health,3224,Credit Card,Health expense
+2025-03-23,Health,1971,UPI,Health expense
+2025-03-23,Shopping,3947,Credit Card,Shopping expense
+2025-03-23,Travel,937,UPI,Travel expense
+2025-03-24,Health,4983,Cash,Health expense
+2025-03-24,Shopping,3901,Debit Card,Shopping expense
+2025-03-25,Bills,4489,Debit Card,Bills expense
+2025-03-25,Shopping,294,UPI,Shopping expense
+2025-03-26,Bills,4283,Debit Card,Bills expense
+2025-03-27,Bills,1875,Debit Card,Bills expense
+2025-03-27,Shopping,3193,Cash,Shopping expense
+2025-03-28,Travel,3541,Debit Card,Travel expense
+2025-03-28,Bills,4745,Cash,Bills expense
+2025-03-28,Health,446,Cash,Health expense
+2025-03-28,Food,3550,UPI,Food expense
+2025-03-29,Health,4638,UPI,Health expense
+2025-03-29,Food,3332,Debit Card,Food expense
+2025-03-29,Entertainment,3865,Debit Card,Entertainment expense
+2025-03-29,Food,1265,UPI,Food expense
+2025-03-30,Shopping,4135,Debit Card,Shopping expense
+2025-03-30,Travel,1921,Cash,Travel expense
+2025-03-30,Food,4193,Credit Card,Food expense
+2025-03-31,Health,1773,Credit Card,Health expense
+2025-03-31,Bills,466,Credit Card,Bills expense
+2025-03-31,Bills,2270,Credit Card,Bills expense
+2025-04-01,Travel,3546,Cash,Travel expense
+2025-04-01,Entertainment,2853,UPI,Entertainment expense
+2025-04-01,Bills,4227,Credit Card,Bills expense
+2025-04-01,Travel,1827,UPI,Travel expense
+2025-04-02,Health,1555,Debit Card,Health expense
+2025-04-03,Health,3833,Cash,Health expense
+2025-04-04,Travel,2245,Credit Card,Travel expense
+2025-04-04,Travel,2815,UPI,Travel expense
+2025-04-04,Entertainment,3107,Credit Card,Entertainment expense
+2025-04-04,Food,3069,Cash,Food expense
+2025-04-05,Entertainment,1846,Cash,Entertainment expense
+2025-04-05,Food,4019,Cash,Food expense
+2025-04-05,Travel,2078,Credit Card,Travel expense
+2025-04-06,Health,1459,UPI,Health expense
+2025-04-06,Food,2308,Cash,Food expense
+2025-04-06,Bills,2297,UPI,Bills expense
+2025-04-07,Health,4165,Debit Card,Health expense
+2025-04-07,Bills,2908,Debit Card,Bills expense
+2025-04-07,Health,2745,UPI,Health expense
+2025-04-07,Shopping,4391,Credit Card,Shopping expense
+2025-04-08,Shopping,699,Credit Card,Shopping expense
+2025-04-08,Travel,4690,Credit Card,Travel expense
+2025-04-08,Food,2540,Debit Card,Food expense
+2025-04-09,Health,4260,UPI,Health expense
+2025-04-09,Health,551,Debit Card,Health expense
+2025-04-09,Health,2312,Cash,Health expense
+2025-04-09,Bills,3752,Debit Card,Bills expense
+2025-04-10,Bills,2560,UPI,Bills expense
+2025-04-10,Bills,799,Credit Card,Bills expense
+2025-04-10,Food,2854,UPI,Food expense
+2025-04-11,Bills,3367,Debit Card,Bills expense
+2025-04-11,Travel,858,Debit Card,Travel expense
+2025-04-11,Entertainment,4192,Debit Card,Entertainment expense
+2025-04-11,Food,3575,Cash,Food expense
+2025-04-12,Food,3715,Credit Card,Food expense
+2025-04-13,Food,4945,Cash,Food expense
+2025-04-13,Health,796,UPI,Health expense
+2025-04-14,Food,1898,UPI,Food expense
+2025-04-14,Travel,1025,UPI,Travel expense
+2025-04-14,Health,2141,Credit Card,Health expense
+2025-04-14,Travel,2946,UPI,Travel expense
+2025-04-15,Travel,1793,Credit Card,Travel expense
+2025-04-15,Bills,470,Debit Card,Bills expense
+2025-04-16,Entertainment,2364,UPI,Entertainment expense
+2025-04-16,Bills,4399,Debit Card,Bills expense
+2025-04-17,Shopping,2108,Cash,Shopping expense
+2025-04-17,Travel,4884,UPI,Travel expense
+2025-04-17,Travel,4953,UPI,Travel expense
+2025-04-18,Health,4837,Debit Card,Health expense
+2025-04-19,Bills,2730,Cash,Bills expense
+2025-04-19,Health,4344,Debit Card,Health expense
+2025-04-19,Entertainment,1835,Debit Card,Entertainment expense
+2025-04-19,Food,4773,Cash,Food expense
+2025-04-20,Travel,197,Credit Card,Travel expense
+2025-04-20,Travel,4795,Credit Card,Travel expense
+2025-04-21,Shopping,3891,Cash,Shopping expense
+2025-04-21,Bills,3880,Credit Card,Bills expense
+2025-04-21,Entertainment,4154,Cash,Entertainment expense
+2025-04-22,Food,1378,UPI,Food expense
+2025-04-22,Food,3626,Debit Card,Food expense
+2025-04-22,Health,2539,UPI,Health expense
+2025-04-23,Shopping,3878,Cash,Shopping expense
+2025-04-23,Bills,3558,Debit Card,Bills expense
+2025-04-23,Bills,292,Credit Card,Bills expense
+2025-04-23,Entertainment,3214,Cash,Entertainment expense
+2025-04-24,Food,1249,Debit Card,Food expense
+2025-04-24,Travel,4704,UPI,Travel expense
+2025-04-24,Shopping,1913,Credit Card,Shopping expense
+2025-04-25,Bills,1722,Credit Card,Bills expense
+2025-04-25,Entertainment,3712,Cash,Entertainment expense
+2025-04-25,Shopping,4382,Credit Card,Shopping expense
+2025-04-26,Shopping,1075,UPI,Shopping expense
+2025-04-27,Food,3397,Credit Card,Food expense
+2025-04-27,Travel,2806,UPI,Travel expense
+2025-04-28,Bills,4786,Cash,Bills expense
+2025-04-28,Entertainment,1128,Debit Card,Entertainment expense
+2025-04-29,Travel,2491,Debit Card,Travel expense
+2025-04-30,Entertainment,4968,UPI,Entertainment expense
+2025-04-30,Entertainment,1953,Debit Card,Entertainment expense
+2025-04-30,Food,2886,UPI,Food expense
+2025-04-30,Shopping,3706,UPI,Shopping expense
+2025-05-01,Travel,819,Cash,Travel expense
+2025-05-01,Bills,3552,Debit Card,Bills expense
+2025-05-02,Entertainment,2203,Credit Card,Entertainment expense
+2025-05-02,Shopping,2888,Cash,Shopping expense
+2025-05-02,Food,1357,Credit Card,Food expense
+2025-05-02,Shopping,2234,UPI,Shopping expense
+2025-05-03,Shopping,1753,Credit Card,Shopping expense
+2025-05-03,Entertainment,549,Debit Card,Entertainment expense
+2025-05-03,Shopping,2354,Credit Card,Shopping expense
+2025-05-03,Bills,3266,UPI,Bills expense
+2025-05-04,Entertainment,2937,Credit Card,Entertainment expense
+2025-05-04,Entertainment,839,UPI,Entertainment expense
+2025-05-04,Shopping,1593,UPI,Shopping expense
+2025-05-05,Bills,160,Cash,Bills expense
+2025-05-05,Food,1706,Credit Card,Food expense
+2025-05-05,Health,4053,Debit Card,Health expense
+2025-05-05,Health,3166,Credit Card,Health expense
+2025-05-06,Food,1407,Debit Card,Food expense
+2025-05-06,Health,3602,Debit Card,Health expense
+2025-05-07,Health,3175,UPI,Health expense
+2025-05-07,Bills,4577,Cash,Bills expense
+2025-05-08,Travel,2974,UPI,Travel expense
+2025-05-09,Bills,1833,Debit Card,Bills expense
+2025-05-09,Food,169,UPI,Food expense
+2025-05-09,Health,163,UPI,Health expense
+2025-05-10,Entertainment,3819,Debit Card,Entertainment expense
+2025-05-10,Entertainment,2303,UPI,Entertainment expense
+2025-05-10,Food,3880,Cash,Food expense
+2025-05-10,Health,3298,UPI,Health expense
+2025-05-11,Travel,3928,Debit Card,Travel expense
+2025-05-11,Food,2634,Credit Card,Food expense
+2025-05-12,Bills,4901,Credit Card,Bills expense
+2025-05-13,Food,483,Credit Card,Food expense
+2025-05-14,Food,2391,Credit Card,Food expense
+2025-05-14,Travel,3430,UPI,Travel expense
+2025-05-14,Travel,828,Debit Card,Travel expense
+2025-05-14,Bills,2909,Credit Card,Bills expense
+2025-05-15,Travel,725,Cash,Travel expense
+2025-05-15,Entertainment,3976,UPI,Entertainment expense
+2025-05-15,Shopping,3454,Debit Card,Shopping expense
+2025-05-16,Health,3892,UPI,Health expense
+2025-05-17,Health,2041,Credit Card,Health expense
+2025-05-17,Health,3490,UPI,Health expense
+2025-05-18,Travel,609,UPI,Travel expense
+2025-05-18,Food,4682,Debit Card,Food expense
+2025-05-18,Bills,866,Cash,Bills expense
+2025-05-19,Entertainment,2246,Credit Card,Entertainment expense
+2025-05-19,Shopping,1854,Cash,Shopping expense
+2025-05-20,Shopping,4126,Debit Card,Shopping expense
+2025-05-20,Bills,3623,Debit Card,Bills expense
+2025-05-20,Health,630,Cash,Health expense
+2025-05-20,Bills,632,Debit Card,Bills expense
+2025-05-21,Health,4840,UPI,Health expense
+2025-05-21,Entertainment,4768,Cash,Entertainment expense
+2025-05-21,Health,4601,Cash,Health expense
+2025-05-22,Health,3066,UPI,Health expense
+2025-05-22,Health,3448,Credit Card,Health expense
+2025-05-23,Travel,674,Debit Card,Travel expense
+2025-05-23,Entertainment,1202,Credit Card,Entertainment expense
+2025-05-23,Food,834,UPI,Food expense
+2025-05-24,Bills,1773,Debit Card,Bills expense
+2025-05-24,Travel,3276,Cash,Travel expense
+2025-05-24,Entertainment,1764,UPI,Entertainment expense
+2025-05-24,Bills,1089,Cash,Bills expense
+2025-05-25,Health,744,Debit Card,Health expense
+2025-05-25,Health,4917,Credit Card,Health expense
+2025-05-26,Health,1124,Debit Card,Health expense
+2025-05-26,Food,4125,UPI,Food expense
+2025-05-26,Travel,147,UPI,Travel expense
+2025-05-26,Health,1611,Cash,Health expense
+2025-05-27,Health,3237,Cash,Health expense
+2025-05-27,Food,3752,Debit Card,Food expense
+2025-05-27,Entertainment,3889,UPI,Entertainment expense
+2025-05-28,Bills,2040,Credit Card,Bills expense
+2025-05-28,Shopping,3960,Cash,Shopping expense
+2025-05-29,Entertainment,115,Credit Card,Entertainment expense
+2025-05-29,Health,4802,Debit Card,Health expense
+2025-05-29,Health,237,Debit Card,Health expense
+2025-05-30,Food,2501,Cash,Food expense
+2025-05-30,Health,1781,Credit Card,Health expense
+2025-05-30,Food,2463,Debit Card,Food expense
+2025-05-31,Entertainment,989,Credit Card,Entertainment expense
+2025-05-31,Entertainment,404,UPI,Entertainment expense
+2025-05-31,Health,4902,Cash,Health expense
+2025-05-31,Entertainment,1266,Debit Card,Entertainment expense
+2025-06-01,Bills,1283,Debit Card,Bills expense
+2025-06-01,Health,896,Cash,Health expense
+2025-06-02,Travel,1254,Cash,Travel expense
+2025-06-03,Health,1382,Debit Card,Health expense
+2025-06-03,Bills,801,Debit Card,Bills expense
+2025-06-04,Shopping,834,Debit Card,Shopping expense
+2025-06-05,Bills,677,Cash,Bills expense
+2025-06-06,Health,3971,Credit Card,Health expense
+2025-06-06,Shopping,1968,Credit Card,Shopping expense
+2025-06-07,Travel,1498,Debit Card,Travel expense
+2025-06-07,Food,820,Cash,Food expense
+2025-06-08,Shopping,2391,Cash,Shopping expense
+2025-06-08,Travel,4160,Credit Card,Travel expense
+2025-06-09,Shopping,729,Credit Card,Shopping expense
+2025-06-09,Entertainment,3738,Cash,Entertainment expense
+2025-06-10,Health,1123,Credit Card,Health expense
+2025-06-10,Health,2435,UPI,Health expense
+2025-06-10,Health,2436,Credit Card,Health expense
+2025-06-11,Food,1959,Cash,Food expense
+2025-06-11,Health,1012,Debit Card,Health expense
+2025-06-11,Food,3114,Debit Card,Food expense
+2025-06-12,Travel,1051,Cash,Travel expense
+2025-06-12,Food,2278,Cash,Food expense
+2025-06-12,Travel,1388,Credit Card,Travel expense
+2025-06-13,Health,844,UPI,Health expense
+2025-06-13,Health,240,Cash,Health expense
+2025-06-13,Health,540,Credit Card,Health expense
+2025-06-13,Travel,2623,Debit Card,Travel expense
+2025-06-14,Shopping,1297,UPI,Shopping expense
+2025-06-14,Travel,2521,Credit Card,Travel expense
+2025-06-14,Shopping,4418,UPI,Shopping expense
+2025-06-15,Bills,731,Credit Card,Bills expense
+2025-06-15,Entertainment,1469,Cash,Entertainment expense
+2025-06-16,Health,2790,Cash,Health expense
+2025-06-16,Shopping,1434,Debit Card,Shopping expense
+2025-06-16,Shopping,158,Credit Card,Shopping expense
+2025-06-17,Health,942,Debit Card,Health expense
+2025-06-17,Bills,1537,Cash,Bills expense
+2025-06-17,Shopping,3688,UPI,Shopping expense
+2025-06-17,Shopping,2830,Debit Card,Shopping expense
+2025-06-18,Bills,3407,Debit Card,Bills expense
+2025-06-18,Shopping,3329,Credit Card,Shopping expense
+2025-06-18,Entertainment,4509,Cash,Entertainment expense
+2025-06-19,Bills,4741,Debit Card,Bills expense
+2025-06-19,Health,2100,UPI,Health expense
+2025-06-19,Health,898,UPI,Health expense
+2025-06-19,Health,1311,Debit Card,Health expense
+2025-06-20,Bills,2710,Cash,Bills expense
+2025-06-20,Food,4203,UPI,Food expense
+2025-06-20,Entertainment,4830,Cash,Entertainment expense
+2025-06-20,Travel,4724,Credit Card,Travel expense
+2025-06-21,Entertainment,642,Credit Card,Entertainment expense
+2025-06-21,Bills,4433,Debit Card,Bills expense
+2025-06-21,Travel,738,Credit Card,Travel expense
+2025-06-22,Health,788,UPI,Health expense
+2025-06-22,Travel,2212,UPI,Travel expense
+2025-06-22,Food,882,UPI,Food expense
+2025-06-23,Food,401,Credit Card,Food expense
+2025-06-24,Travel,4302,Credit Card,Travel expense
+2025-06-24,Entertainment,4596,Cash,Entertainment expense
+2025-06-24,Shopping,4399,UPI,Shopping expense
+2025-06-24,Food,1149,UPI,Food expense
+2025-06-25,Travel,3019,Debit Card,Travel expense
+2025-06-25,Entertainment,1562,Debit Card,Entertainment expense
+2025-06-25,Entertainment,3668,UPI,Entertainment expense
+2025-06-25,Entertainment,4932,Cash,Entertainment expense
+2025-06-26,Shopping,2472,UPI,Shopping expense
+2025-06-26,Bills,1761,Cash,Bills expense
+2025-06-26,Travel,4734,Debit Card,Travel expense
+2025-06-27,Health,2307,Cash,Health expense
+2025-06-28,Food,1852,Debit Card,Food expense
+2025-06-28,Entertainment,2246,Debit Card,Entertainment expense
+2025-06-28,Food,2903,Cash,Food expense
+2025-06-28,Health,3661,Cash,Health expense
+2025-06-29,Health,3177,Debit Card,Health expense

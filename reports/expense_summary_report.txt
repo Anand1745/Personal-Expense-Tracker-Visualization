@@ -1,0 +1,26 @@
+PERSONAL EXPENSE TRACKER REPORT
+==================================================
+
+Total Spending: ₹1,169,196.00
+Highest Spending Category: Health
+Average Daily Spending: ₹6,495.53
+
+CATEGORY-WISE SPENDING
+----------------------------------------
+Category
+Health           235476
+Food             207107
+Travel           205037
+Bills            185950
+Entertainment    180553
+Shopping         155073
+
+MONTHLY SPENDING
+----------------------------------------
+Month
+2025-01    159539
+2025-02    188572
+2025-03    211369
+2025-04    233538
+2025-05    205320
+2025-06    170858
